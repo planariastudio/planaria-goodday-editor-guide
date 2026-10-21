@@ -93,6 +93,8 @@ section{margin:0 0 50px;scroll-margin-top:74px}
 h2{font-size:25px;font-weight:700}
 p{margin:0 0 13px;max-width:var(--maxw)}
 ul,ol{margin:0 0 14px;padding-left:20px;max-width:var(--maxw)}
+.howto{margin:0 0 16px;padding-left:22px}
+.howto li{margin:0 0 8px;padding-left:2px}
 li{margin-bottom:6px}
 strong{font-weight:600;color:var(--ink)}
 
@@ -269,6 +271,7 @@ footer{max-width:var(--maxw);color:var(--muted);font-size:13.4px;padding-top:8px
       <div class="note do">
         <span class="lab">If you have never used something like this before</span>
         <p>You do not have to check anything on a schedule, and nothing here is a chat you have to keep up with. A job only appears in <span class="b">My Work</span> when it is genuinely your turn, and it leaves by itself when you hand it on. If My Work is empty, there is nothing waiting on you.</p>
+        <p>One exception, and it is the only thing in My Work you have to clear yourself: a <b>revision ticket</b> stays until you set it to ROUND DONE. More on that when you get to revisions.</p>
       </div>
     </div>
   </div>
@@ -696,7 +699,22 @@ footer{max-width:var(--maxw);color:var(--muted);font-size:13.4px;padding-top:8px
   <div class="step">
     <div class="step-h"><span class="step-n">5</span><h3>Do the work, then set the ticket to ROUND DONE</h3></div>
     <div class="step-body">
-      <p>Open the revision ticket, click its status, and choose <span class="st" style="--c:var(--s-done)">ROUND DONE</span>. That status exists only for revision tickets. Never put it on a job.</p>
+      <p>The status has to be changed <b>on the ticket itself</b>, and the ticket has to be open to do it. Three clicks:</p>
+
+      <ol class="howto">
+        <li><b>Open the ticket.</b> On the job, scroll to <span class="b">Subtasks</span> and click the ticket's <b>name</b> — "Internal revision 2", or whatever round it is. The ticket opens as its own page.</li>
+        <li><b>Find Status.</b> It is the first row on the right hand side of the ticket, in the same place Status sits on a job. Click it.</li>
+        <li><b>Choose <span class="st" style="--c:var(--s-done)">ROUND DONE</span>.</b> The list that opens is the full status list. Ignore every other line in it.</li>
+      </ol>
+
+      <div class="note dont">
+        <span class="lab">The coloured word in the Subtasks list is not a button</span>
+        <p>On the job, each ticket in the Subtasks list shows its status next to it — <span class="st" style="--c:var(--s-todo)">TO DO</span>, <span class="st" style="--c:var(--s-done)">ROUND DONE</span>. That is a <b>label, not a control</b>. Clicking it does nothing at all, and no message appears to tell you so.</p>
+        <p>This is the step people get stuck on. If clicking the status did nothing, you were clicking the label on the job. Click the ticket's <b>name</b> instead, which opens it, and change the status in there.</p>
+      </div>
+
+      <p>Do this <b>once per ticket</b>. Closing one round does not close the others, and there is no way to close a ticket from the job.</p>
+
       <figure>
         <div class="shot">
           <div class="shot-bar"><span class="dot"></span> PRO-39 · Client revision 2 · Status</div>
@@ -736,6 +754,14 @@ footer{max-width:var(--maxw);color:var(--muted);font-size:13.4px;padding-top:8px
       </figure>
       <p>If there is still another ticket open on the job, nothing moves yet. Finish that one too.</p>
       <p>Every round goes back through SENT TO SPV, including client rounds. Your SPV sees it before the client does, every time.</p>
+
+      <div class="note watch">
+        <span class="lab">Close each round the day you finish it, or My Work silts up</span>
+        <p>A revision ticket sits in your <span class="b">My Work</span> until it is <span class="st" style="--c:var(--s-done)">ROUND DONE</span>. Nothing else takes it out — not the job moving on, not the next round starting, not the client approving. Jobs leave My Work by themselves when you hand them on; <b>tickets do not</b>. They are the one thing on the board you have to close by hand.</p>
+        <p>So if round two is finished and you start round three without closing round two, both are now in My Work, and the next round makes three. After a few jobs it stops being a to-do list and becomes a wall, and the one ticket that genuinely needs you is lost in it.</p>
+        <p><b>It also stalls the job.</b> The job only moves when <i>every</i> ticket on it is closed. An old ticket from a round you actually finished weeks ago will quietly hold the current round back, and nothing tells you that is the reason — the job just sits there looking like it is waiting on your SPV when it is really waiting on you.</p>
+        <p>If your My Work is already deep: work down the revision tickets, oldest first. For each one, open the ticket, check that round really was delivered, and set it to ROUND DONE. Jobs that were stuck will start moving on their own as the last ticket on each closes. If you are not sure whether a round was finished, ask your SPV rather than closing it to tidy the list.</p>
+      </div>
 
       <div class="note dont">
         <span class="lab">Two places to read, and neither is yours to edit</span>
@@ -790,7 +816,7 @@ footer{max-width:var(--maxw);color:var(--muted);font-size:13.4px;padding-top:8px
     <li><span class="f">Deadline</span> is your date. Not Start/End.</li>
     <li>The brief is at the top of the job. Each round's notes are on that round's ticket, in <span class="f">Revision brief</span>.</li>
     <li><span class="st" style="--c:var(--s-editing)">EDITING</span> when you start. <span class="st" style="--c:var(--s-internal)">SENT TO SPV</span> when it is ready. Those are your only two status changes.</li>
-    <li>Revisions arrive as a numbered ticket. Read it, do it, set the ticket to ROUND DONE. The job sends itself back.</li>
+    <li>Revisions arrive as a numbered ticket. Read it, do it, then <b>open the ticket</b> and set its Status to ROUND DONE — the coloured status on the job's Subtasks list is only a label and cannot be clicked. The job sends itself back once every ticket on it is closed.</li>
     <li>Log your hours in <span class="f">Time Reports</span> on the job before you stop for the day. Roughly right is right enough.</li>
     <li>Where the files go on Drive is the <strong>Filing system guide</strong>, not this page.</li>
   </ol>
